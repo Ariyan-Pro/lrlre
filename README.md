@@ -6,9 +6,9 @@
 
 ### Low-Resource Language Reasoning Engine
 
-**Enterprise-grade symbolic NLP reasoning system for edge environments.**
+**Symbolic NLP reasoning prototype for low-resource language experiments.**
 
-**100% Symbolic · 0% Neural · 100% Explainable · 100% Deterministic**
+**Symbolic-first · No neural model dependency · Explainable outputs · 100% Deterministic**
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104.1-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com)
@@ -19,7 +19,7 @@
 [![Languages](https://img.shields.io/badge/Languages-5_Supported-orange?style=for-the-badge)]()
 [![Memory](https://img.shields.io/badge/Memory-<100MB-green?style=for-the-badge)]()
 
-[🚀 Quick Start](#-quick-start) · [🧠 Architecture](#-architecture) · [📊 Three Versions](#-three-production-ready-versions) · [🌐 Multilingual](#-multilingual-support) · [🐛 Issues](https://github.com/Ariyan-Pro/lrlre/issues)
+[🚀 Quick Start](#-quick-start) · [🧠 Architecture](#-architecture) · [📊 Three Versions](#-three-prototype-versions) · [🌐 Multilingual](#-multilingual-support) · [🐛 Issues](https://github.com/Ariyan-Pro/lrlre/issues)
 
 </div>
 
@@ -31,7 +31,7 @@ Most NLP systems today require large language models, GPU infrastructure, and cl
 
 **LRLRE is a 100% symbolic NLP reasoning engine** — built on Robinson's unification, Forward/Backward Chaining inference, and NetworkX knowledge graphs. It runs on a Raspberry Pi. It supports 5 languages. It never hallucinates. Every inference is deterministic, explainable, and auditable.
 
-> **100% Symbolic · 0% Neural · No LLMs · No GPU · No Cloud Required**
+> **Symbolic-first · No neural model dependency · No LLMs · No GPU · No Cloud Required**
 
 ---
 
@@ -54,10 +54,10 @@ Most NLP systems today require large language models, GPU infrastructure, and cl
 
 ## ✨ Features
 
-- **🧠 100% Symbolic Reasoning** — No LLMs, no neural models, no probabilistic approximation. Every inference follows an explicit, auditable rule chain.
+- **🧠 Symbolic-first Reasoning** — No LLMs, no neural models, no probabilistic approximation. Every inference follows an explicit, auditable rule chain.
 - **🔄 Deterministic Inference** — Robinson's Unification Algorithm combined with Forward and Backward Chaining. Same input always produces the same output.
 - **🌐 Multilingual Processing** — English, Japanese (Janome/Sudachi), Korean, Chinese (Unicode character analysis), and French — all handled by a unified processing layer.
-- **📊 Three Dashboard Versions** — v7.0 analysis-first, v8.2 animation-first (Bento Grid), v10.0 combined ultimate edition. Choose your deployment style.
+- **📊 Three Dashboard Versions** — v7.0 analysis-first, v8.2 animation-first (Bento Grid), v10.0 combined combined edition. Choose your deployment style.
 - **⚡ Edge-Optimized** — < 100MB memory footprint. Runs on constrained hardware without cloud connectivity.
 - **🕸️ Knowledge Graph Architecture** — NetworkX graph structures with SQLite persistence. Supports 10,000+ facts and rules with < 5ms CRUD latency.
 - **📡 Real-Time WebSocket** — Live inference updates pushed to the dashboard without polling.
@@ -65,13 +65,13 @@ Most NLP systems today require large language models, GPU infrastructure, and cl
 
 ---
 
-## 📊 Three Production-Ready Versions
+## 📊 Three Included Dashboard Versions
 
 | Version | Codename | Entry Point | Port | Best For |
 |:--------|:---------|:------------|:-----|:---------|
 | **v7.0** | 🧠 Analysis Edition | `start_analytics_v7.py` | 8007 | Detailed Unicode, logical, entity analysis |
 | **v8.2** | ✨ Bento Grid | `start_analytics_v8_bento_grid.py` | 8009 | Animations, flip cards, scroll effects |
-| **v10.0** | 💎 Ultimate Complete | `ultimate_v10_fixed.py` | 8013 | Everything combined ← **Recommended** |
+| **v10.0** | 💎 Combined dashboard | `combined_v10_fixed.py` | 8013 | Everything combined ← **Recommended** |
 
 ---
 
@@ -90,7 +90,7 @@ graph TD
     subgraph UI["🖥️ User Interface Layer"]
         V7["v7.0\nAnalysis Dashboard\nlocalhost:8007"]
         V8["v8.2\nBento Grid Animations\nlocalhost:8009"]
-        V10["v10.0 ⭐\nUltimate Complete\nlocalhost:8013"]
+        V10["v10.0 ⭐\nCombined dashboard\nlocalhost:8013"]
     end
 
     subgraph API["⚡ FastAPI Server Layer"]
@@ -205,7 +205,7 @@ graph LR
         B4[3 Themes\nMilky Way etc.]
     end
 
-    subgraph V10["💎 v10.0 — Ultimate\nPort 8013 ⭐"]
+    subgraph V10["💎 v10.0 — Combined\nPort 8013 ⭐"]
         C1[All v7.0\nFeatures]
         C2[All v8.2\nFeatures]
         C3[Global Mouse\nEffects]
@@ -390,7 +390,7 @@ fig, ax = plt.subplots(figsize=(12, 5))
 fig.patch.set_facecolor('#0d1117')
 ax.set_facecolor('#161b22')
 
-versions = ['v7.0\nAnalysis', 'v8.2\nBento Grid', 'v10.0\nUltimate ⭐']
+versions = ['v7.0\nAnalysis', 'v8.2\nBento Grid', 'v10.0\nCombined']
 features = ['Unicode\nAnalysis', 'Entity\nExtraction', 'Bento Grid\nUI', 'Flip Card\nAnimations',
             'Multiple\nThemes', 'WebSocket\nReal-time', 'Mouse\nEffects', 'Analytics\nDashboard']
 
@@ -508,8 +508,8 @@ Start-Process "http://localhost:8007"
 python start_analytics_v8_bento_grid.py
 Start-Process "http://localhost:8009"
 
-# Option 3 — v10.0 Ultimate Complete (port 8013) ← RECOMMENDED
-python ultimate_v10_fixed.py
+# Option 3 — v10.0 Combined dashboard (port 8013) ← RECOMMENDED
+python combined_v10_fixed.py
 Start-Process "http://localhost:8013"
 
 # Or use the included batch launcher
@@ -559,7 +559,7 @@ python -m pytest tests/ -v --tb=short
 
 ---
 
-## 🏭 Production Deployment
+## 🏭 prototype Deployment
 
 ### Gunicorn (Linux / macOS)
 
@@ -568,7 +568,7 @@ python -m pytest tests/ -v --tb=short
 gunicorn -w 4 -k uvicorn.workers.UvicornWorker start_analytics_v7:app
 
 # Deploy v10.0 (recommended)
-gunicorn -w 4 -k uvicorn.workers.UvicornWorker ultimate_v10_fixed:app --bind 0.0.0.0:8013
+gunicorn -w 4 -k uvicorn.workers.UvicornWorker combined_v10_fixed:app --bind 0.0.0.0:8013
 ```
 
 ### Docker (PowerShell)
@@ -577,7 +577,7 @@ gunicorn -w 4 -k uvicorn.workers.UvicornWorker ultimate_v10_fixed:app --bind 0.0
 # Build image
 docker build -t lrlre-enterprise:v13.0 .
 
-# Run v10.0 Ultimate
+# Run v10.0 Combined
 docker run -d -p 8013:8013 --name lrlre lrlre-enterprise:v13.0
 
 # Or use Docker Compose
@@ -592,7 +592,7 @@ Start-Process "http://localhost:8013"
 
 ### Nginx Reverse Proxy
 
-The repo includes a pre-configured `nginx.conf` for production reverse proxy:
+The repo includes a pre-configured `nginx.conf` for prototype reverse proxy:
 
 ```bash
 # Apply nginx config (Linux)
@@ -641,7 +641,7 @@ lrlre/
 ├── logo.png                              # Project logo
 ├── start_analytics_v7.py                 # v7.0 — Analysis dashboard (port 8007)
 ├── start_analytics_v8_bento_grid.py      # v8.2 — Bento Grid UI (port 8009)
-├── ultimate_v10_fixed.py                 # v10.0 — Ultimate Complete (port 8013) ⭐
+├── combined_v10_fixed.py                 # v10.0 — Combined dashboard (port 8013) ⭐
 ├── v10_wrapper.py                        # v10.0 wrapper utility
 │
 ├── lrlre/                                # Core engine modules
@@ -665,7 +665,7 @@ lrlre/
 ├── start_lrlre.bat                       # Alternative batch launcher
 ├── Dockerfile                            # Docker image definition
 ├── docker-compose.yml                    # Docker Compose stack
-├── nginx.conf                            # Production reverse proxy config
+├── nginx.conf                            # prototype reverse proxy config
 ├── pyproject.toml
 ├── requirements.txt
 └── LICENSE.md
@@ -675,7 +675,7 @@ lrlre/
 
 ## 🤖 AI & Model Transparency
 
-- **Model Type**: 100% Symbolic (rule-based) — no neural weights, no training data, no probabilistic outputs
+- **Model Type**: Symbolic-first (rule-based) — no neural weights, no training data, no probabilistic outputs
 - **Inference Method**: Robinson's Unification + Forward/Backward Chaining — fully deterministic
 - **External APIs**: None — fully local, no cloud connectivity required
 - **Hallucination Risk**: Zero — symbolic systems only produce outputs derivable from the explicit knowledge base
@@ -721,7 +721,7 @@ git push origin feature/AmazingFeature
 
 <div align="center">
 
-**100% Symbolic · 0% Neural · 100% Explainable**
+**Symbolic-first · No neural model dependency · Explainable outputs**
 
 *Built with ❤️ by the LRLRE Project Team*
 
