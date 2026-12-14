@@ -704,7 +704,7 @@ git push origin feature/AmazingFeature
 
 ## 📄 License
 
-[MIT](LICENSE.md) © 2026 [Ariyan Pro](https://github.com/Ariyan-Pro)
+[MIT](LICENSE.md) © 2026 [Ariyan Nadeem](https://github.com/Ariyan-Pro)
 
 ---
 
