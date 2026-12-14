@@ -185,7 +185,7 @@ The LRLRE project has been rigorously tested across all documented functionality
 | Concurrent Users | 100+ verified | 100+ | ✅ MEETS |
 
 ### Operations Per Second
-- Language Detection: **High throughput in local benchmark (not guaranteed)**
+- Language Detection: **High throughput in local benchmark (not assurance)**
 - Inference Cycles: **978,000+ ops/sec**
 - Rules Evaluation: **2.8M+ ops/sec**
 - Fact Retrieval: **4.4M+ ops/sec**
